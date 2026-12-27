@@ -1,0 +1,30 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Boston" id="boston">
+    <mxGraphModel grid="1" gridSize="2" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="edge_kennedy" style="endArrow=none;startArrow=none;html=0;strokeColor=#B55321;strokeWidth=1.55;dashed=0;dashPattern=4 3;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="59" y="80" as="sourcePoint"/><mxPoint x="224" y="14" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="edge_laguardia" style="endArrow=none;startArrow=none;html=0;strokeColor=#005581;strokeWidth=2.2;dashed=0;dashPattern=4 3;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="59" y="80" as="sourcePoint"/><mxPoint x="224" y="58" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="edge_newark" style="endArrow=none;startArrow=none;html=0;strokeColor=#758893;strokeWidth=1.35;dashed=1;dashPattern=4 3;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="59" y="80" as="sourcePoint"/><mxPoint x="224" y="102" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="edge_baltimore" style="endArrow=none;startArrow=none;html=0;strokeColor=#B55321;strokeWidth=1.55;dashed=0;dashPattern=4 3;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="59" y="80" as="sourcePoint"/><mxPoint x="224" y="146" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="bos" value="" style="ellipse;html=0;fillColor=#005581;strokeColor=#005581;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="52" y="73" width="14" height="14" as="geometry"/></mxCell>
+        <mxCell id="outer_kennedy" value="" style="ellipse;html=0;fillColor=#FFFFFF;strokeColor=#B55321;strokeWidth=1.9;" vertex="1" parent="1"><mxGeometry x="214" y="4" width="20" height="20" as="geometry"/></mxCell>
+        <mxCell id="kennedy" value="" style="ellipse;html=0;fillColor=#FFFFFF;strokeColor=#B55321;strokeWidth=1.7;" vertex="1" parent="1"><mxGeometry x="218" y="8" width="12" height="12" as="geometry"/></mxCell>
+        <mxCell id="laguardia" value="" style="ellipse;html=0;fillColor=#005581;strokeColor=#005581;strokeWidth=1.7;" vertex="1" parent="1"><mxGeometry x="218" y="52" width="12" height="12" as="geometry"/></mxCell>
+        <mxCell id="newark" value="" style="ellipse;html=0;fillColor=#FFFFFF;strokeColor=#758893;strokeWidth=1.7;" vertex="1" parent="1"><mxGeometry x="218" y="96" width="12" height="12" as="geometry"/></mxCell>
+        <mxCell id="outer_baltimore" value="" style="ellipse;html=0;fillColor=#FFFFFF;strokeColor=#B55321;strokeWidth=1.9;" vertex="1" parent="1"><mxGeometry x="214" y="136" width="20" height="20" as="geometry"/></mxCell>
+        <mxCell id="baltimore" value="" style="ellipse;html=0;fillColor=#FFFFFF;strokeColor=#B55321;strokeWidth=1.7;" vertex="1" parent="1"><mxGeometry x="218" y="140" width="12" height="12" as="geometry"/></mxCell>
+        <mxCell id="name_bos" value="Boston" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=right;fontFamily=Times New Roman;fontSize=12;fontColor=#182B37;spacing=0;" vertex="1" parent="1"><mxGeometry x="2" y="71" width="42" height="18" as="geometry"/></mxCell>
+        <mxCell id="name_kennedy" value="Kennedy" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;fontFamily=Times New Roman;fontSize=12;fontColor=#182B37;spacing=0;" vertex="1" parent="1"><mxGeometry x="241" y="5" width="60" height="18" as="geometry"/></mxCell>
+        <mxCell id="time_kennedy" value="395 s" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=center;fontFamily=Times New Roman;fontSize=12;fontColor=#B55321;spacing=0;" vertex="1" parent="1"><mxGeometry x="149" y="12" width="36" height="18" as="geometry"/></mxCell>
+        <mxCell id="name_laguardia" value="LaGuardia" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;fontFamily=Times New Roman;fontSize=12;fontColor=#182B37;spacing=0;" vertex="1" parent="1"><mxGeometry x="241" y="49" width="60" height="18" as="geometry"/></mxCell>
+        <mxCell id="time_laguardia" value="390 s" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=center;fontFamily=Times New Roman;fontSize=12;fontColor=#005581;spacing=0;" vertex="1" parent="1"><mxGeometry x="149" y="45.5" width="36" height="18" as="geometry"/></mxCell>
+        <mxCell id="name_newark" value="Newark" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;fontFamily=Times New Roman;fontSize=12;fontColor=#182B37;spacing=0;" vertex="1" parent="1"><mxGeometry x="241" y="93" width="60" height="18" as="geometry"/></mxCell>
+        <mxCell id="time_newark" value="385 s" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=center;fontFamily=Times New Roman;fontSize=12;fontColor=#758893;spacing=0;" vertex="1" parent="1"><mxGeometry x="149" y="96.4" width="36" height="18" as="geometry"/></mxCell>
+        <mxCell id="name_baltimore" value="Baltimore" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;fontFamily=Times New Roman;fontSize=12;fontColor=#182B37;spacing=0;" vertex="1" parent="1"><mxGeometry x="241" y="137" width="60" height="18" as="geometry"/></mxCell>
+        <mxCell id="time_baltimore" value="325 s" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=center;fontFamily=Times New Roman;fontSize=12;fontColor=#B55321;spacing=0;" vertex="1" parent="1"><mxGeometry x="149" y="129" width="36" height="18" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,38 @@
+{
+ "model": "xpatch",
+ "seed": 29,
+ "settings": {
+  "enc_in": 29,
+  "patch_len": 16,
+  "stride": 8,
+  "padding_patch": "end",
+  "ma_type": "ema",
+  "alpha": 0.3,
+  "beta": 0.3,
+  "num_workers": 10,
+  "num_epochs": 100,
+  "batch_size": 32,
+  "patience": 10,
+  "lr": 0.0001,
+  "loss": "MAE",
+  "lradj": "type1",
+  "revin": 1,
+  "dec_in": 29,
+  "c_out": 29,
+  "seq_len": 96,
+  "pred_len": 12,
+  "task_name": "long_term_forecast",
+  "device": "cuda"
+ },
+ "validation": [
+  0.02634141407907009,
+  0.026360271498560905,
+  0.026252087205648422,
+  0.02606944553554058,
+  0.026202449575066566,
+  0.026072368025779724,
+  0.026141900569200516
+ ],
+ "seconds": 12.843999999808148,
+ "parameters": 19286
+}

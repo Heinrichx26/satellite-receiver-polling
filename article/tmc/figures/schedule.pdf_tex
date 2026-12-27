@@ -1,0 +1,93 @@
+%% Creator: Inkscape 1.4.4 (dcaf3e7, 2026-05-05), www.inkscape.org
+%% PDF/EPS/PS + LaTeX output extension by Johan Engelen, 2010
+%% Accompanies image file 'schedule.pdf' (pdf, eps, ps)
+%%
+%% To include the image in your LaTeX document, write
+%%   \input{<filename>.pdf_tex}
+%%  instead of
+%%   \includegraphics{<filename>.pdf}
+%% To scale the image, write
+%%   \def\svgwidth{<desired width>}
+%%   \input{<filename>.pdf_tex}
+%%  instead of
+%%   \includegraphics[width=<desired width>]{<filename>.pdf}
+%%
+%% Images with a different path to the parent latex file can
+%% be accessed with the `import' package (which may need to be
+%% installed) using
+%%   \usepackage{import}
+%% in the preamble, and then including the image with
+%%   \import{<path to file>}{<filename>.pdf_tex}
+%% Alternatively, one can specify
+%%   \graphicspath{{<path to file>/}}
+%% 
+%% For more information, please see info/svg-inkscape on CTAN:
+%%   http://tug.ctan.org/tex-archive/info/svg-inkscape
+%%
+\begingroup%
+  \makeatletter%
+  \providecommand\color[2][]{%
+    \errmessage{(Inkscape) Color is used for the text in Inkscape, but the package 'color.sty' is not loaded}%
+    \renewcommand\color[2][]{}%
+  }%
+  \providecommand\transparent[1]{%
+    \errmessage{(Inkscape) Transparency is used (non-zero) for the text in Inkscape, but the package 'transparent.sty' is not loaded}%
+    \renewcommand\transparent[1]{}%
+  }%
+  \providecommand\rotatebox[2]{#2}%
+  \newcommand*\fsize{\dimexpr\f@size pt\relax}%
+  \newcommand*\lineheight[1]{\fontsize{\fsize}{#1\fsize}\selectfont}%
+  \ifx\svgwidth\undefined%
+    \setlength{\unitlength}{273bp}%
+    \ifx\svgscale\undefined%
+      \relax%
+    \else%
+      \setlength{\unitlength}{\unitlength * \real{\svgscale}}%
+    \fi%
+  \else%
+    \setlength{\unitlength}{\svgwidth}%
+  \fi%
+  \global\let\svgwidth\undefined%
+  \global\let\svgscale\undefined%
+  \makeatother%
+  \begin{picture}(1,0.37912088)%
+    \lineheight{1}%
+    \setlength\tabcolsep{0pt}%
+    \put(0,0){\includegraphics[width=\unitlength,page=1]{schedule.pdf}}%
+    \put(0.25274725,0.33241758){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}15 s\end{tabular}}}}%
+    \put(0,0){\includegraphics[width=\unitlength,page=2]{schedule.pdf}}%
+    \put(0.36813187,0.03021978){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}\textbf{9 sites}\end{tabular}}}}%
+    \put(0,0){\includegraphics[width=\unitlength,page=3]{schedule.pdf}}%
+    \put(0.48351648,0.33241758){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}10 s\end{tabular}}}}%
+    \put(0,0){\includegraphics[width=\unitlength,page=4]{schedule.pdf}}%
+    \put(0.5989011,0.03021978){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}\textbf{6 sites}\end{tabular}}}}%
+    \put(0,0){\includegraphics[width=\unitlength,page=5]{schedule.pdf}}%
+    \put(0.71428571,0.33241758){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}5 s\end{tabular}}}}%
+    \put(0,0){\includegraphics[width=\unitlength,page=6]{schedule.pdf}}%
+    \put(0.82967033,0.03021978){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}\textbf{0 sites}\end{tabular}}}}%
+    \put(0,0){\includegraphics[width=\unitlength,page=7]{schedule.pdf}}%
+    \put(0.94505495,0.33241758){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}0 s\end{tabular}}}}%
+    \put(0,0){\includegraphics[width=\unitlength,page=8]{schedule.pdf}}%
+    \put(0.17307692,0.33241758){\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}Time left\end{tabular}}}}%
+    \put(0,0){\includegraphics[width=\unitlength,page=9]{schedule.pdf}}%
+    \put(0.22252747,0.03021978){\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}Final batch\end{tabular}}}}%
+    \put(0,0){\includegraphics[width=\unitlength,page=10]{schedule.pdf}}%
+    \put(0.82967033,0.18681319){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}No requests\end{tabular}}}}%
+    \put(0,0){\includegraphics[width=\unitlength,page=11]{schedule.pdf}}%
+    \put(0.22252747,0.27197802){\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}Boston\end{tabular}}}}%
+    \put(0,0){\includegraphics[width=\unitlength,page=12]{schedule.pdf}}%
+    \put(0.36813187,0.27197802){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}Pass\end{tabular}}}}%
+    \put(0,0){\includegraphics[width=\unitlength,page=13]{schedule.pdf}}%
+    \put(0.22252747,0.21428571){\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}Baltimore\end{tabular}}}}%
+    \put(0,0){\includegraphics[width=\unitlength,page=14]{schedule.pdf}}%
+    \put(0.36813187,0.21428571){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}Fail\end{tabular}}}}%
+    \put(0,0){\includegraphics[width=\unitlength,page=15]{schedule.pdf}}%
+    \put(0.22252747,0.15659341){\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}Kennedy\end{tabular}}}}%
+    \put(0,0){\includegraphics[width=\unitlength,page=16]{schedule.pdf}}%
+    \put(0.36813187,0.15659341){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}Timeout\end{tabular}}}}%
+    \put(0,0){\includegraphics[width=\unitlength,page=17]{schedule.pdf}}%
+    \put(0.22252747,0.0989011){\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}LaGuardia\end{tabular}}}}%
+    \put(0,0){\includegraphics[width=\unitlength,page=18]{schedule.pdf}}%
+    \put(0.5989011,0.0989011){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}Pass\end{tabular}}}}%
+  \end{picture}%
+\endgroup%

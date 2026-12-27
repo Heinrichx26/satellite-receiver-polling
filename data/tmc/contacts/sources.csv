@@ -1,0 +1,12 @@
+url,filename,sha256_uncompressed
+https://madis-data.ncep.noaa.gov/madisPublic/data/archive/2025/10/06/LDAD/hfmetar/netCDF/20251006_0900.gz,20251006_0900.gz,b8e645bfa85e258dcf715dd0665a983485ce1cd6aef4bb9b4905a35e3cbf8966
+https://madis-data.ncep.noaa.gov/madisPublic/data/archive/2025/10/18/LDAD/hfmetar/netCDF/20251018_0600.gz,20251018_0600.gz,6ad84ac2750a778c37cb2a30528c4687ae6d0d51854cac7f275b9ee2dee3f285
+https://madis-data.ncep.noaa.gov/madisPublic/data/archive/2025/10/26/LDAD/hfmetar/netCDF/20251026_0700.gz,20251026_0700.gz,a15f5ece39be6e58191b1a96147ef110f72340c0cb468f083fef19aab4968783
+https://madis-data.ncep.noaa.gov/madisPublic/data/archive/2025/11/05/LDAD/hfmetar/netCDF/20251105_0700.gz,20251105_0700.gz,1912f1b0368bfa1d481feac40b00866a3f5b8a33e7af0c8772e7718027985657
+https://madis-data.ncep.noaa.gov/madisPublic/data/archive/2025/11/25/LDAD/hfmetar/netCDF/20251125_0600.gz,20251125_0600.gz,ef6c820ed720c95228dc7a0bc54a0ec06002bd9b0f22688909ac64cfe8fe6663
+https://madis-data.ncep.noaa.gov/madisPublic/data/archive/2025/12/20/LDAD/hfmetar/netCDF/20251220_0600.gz,20251220_0600.gz,1e2a3c58eb1138d7b7f9dfacedb34d533a8ef6efd9fdcac523d9b90ad33379cf
+https://madis-data.ncep.noaa.gov/madisPublic/data/archive/2026/01/09/LDAD/hfmetar/netCDF/20260109_0600.gz,20260109_0600.gz,72ab3b6a2fb8b8f5509a72b38aa296c12cf7653508de6d02e19254fa72d32665
+https://madis-data.ncep.noaa.gov/madisPublic/data/archive/2026/01/18/LDAD/hfmetar/netCDF/20260118_0900.gz,20260118_0900.gz,b5d24eb9c209a04198c5674a9cff72027e5db9a56278f844e8dd4ba3ff536bd3
+https://madis-data.ncep.noaa.gov/madisPublic/data/archive/2026/02/15/LDAD/hfmetar/netCDF/20260215_0900.gz,20260215_0900.gz,5c16fbff025a592a6ef32e102c9ff036a59cde1b7076df5fe55cb9270797ddd2
+https://madis-data.ncep.noaa.gov/madisPublic/data/archive/2026/02/16/LDAD/hfmetar/netCDF/20260216_0900.gz,20260216_0900.gz,0713597534aea5baa026b71ed9230d3792fe1645e111865d732554bb23d37aa0
+https://madis-data.ncep.noaa.gov/madisPublic/data/archive/2026/02/18/LDAD/hfmetar/netCDF/20260218_0900.gz,20260218_0900.gz,db85ceba939ef2d6f13deea6a48a3718c179f9a06336ed561063dc2c28ec9257

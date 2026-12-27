@@ -1,0 +1,36 @@
+{
+ "model": "amplifier",
+ "seed": 17,
+ "settings": {
+  "use_amp": 0,
+  "label_len": 48,
+  "embed": "timeF",
+  "SCI": 0,
+  "enc_in": 29,
+  "hidden_size": 128,
+  "output_attention": 0,
+  "batch_size": 32,
+  "lradj": "type1",
+  "lr": 0.02,
+  "num_epochs": 10,
+  "num_workers": 0,
+  "patience": 3,
+  "dec_in": 29,
+  "c_out": 29,
+  "seq_len": 96,
+  "pred_len": 12,
+  "task_name": "long_term_forecast",
+  "device": "cuda"
+ },
+ "validation": [
+  0.026791442185640335,
+  0.026223720982670784,
+  0.026516443118453026,
+  0.026018276810646057,
+  0.02609357051551342,
+  0.026177333667874336,
+  0.0262603797018528
+ ],
+ "seconds": 11.297000000020489,
+ "parameters": 80257
+}
