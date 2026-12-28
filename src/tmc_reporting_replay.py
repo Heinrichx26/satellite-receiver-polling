@@ -100,8 +100,8 @@ def record(edges, values, previous, cached, prior, live, known):
     return row
 
 
-def american(full, policy=record):
-    prior = estimate()
+def american(full, policy=record, priors=None):
+    prior = estimate() if priors is None else priors
     cutoff = lifetime()
     seen = set()
     for period, folder in [('mozi', BASE), ('transfer', BASE/'flying')]:

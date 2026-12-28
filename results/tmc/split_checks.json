@@ -1,0 +1,10 @@
+{
+  "graphs": 46,
+  "filters": 55962,
+  "transcripts": 621194,
+  "scores": 106998,
+  "input_bounds": 63360,
+  "optima": 4392,
+  "ternary_optima": 4392,
+  "ternary_scores": 106998
+}

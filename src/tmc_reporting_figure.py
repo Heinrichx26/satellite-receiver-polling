@@ -4,13 +4,13 @@ from tmc_chart_style import BLUE, COPPER, GRID, INK, OUT, SLATE, np, output, pd,
 def reporting():
     figure, axes = plt.subplots(1, 3, figsize=(7.16, 2.04), sharey=True)
     figure.subplots_adjust(left=.083, right=.986, bottom=.225, top=.736, wspace=.135)
-    series = [('predicted', BLUE, '-', 'o', 'Groups in advance'),
-              ('assigned', SLATE, (0, (2, 1.8)), 's', 'Separate assignment'),
-              ('adaptive', COPPER, (0, (5, 1.6)), '^', 'Selective reassignment')]
-    panels = [('curve', '(a)  United States'), ('levels', '(b)  Europe: Mozi'),
-              ('flying_levels', '(c)  Europe: Flying Laptop')]
+    series = [('bit_group', SLATE, (0, (2, 1.6)), 's', 'By station'),
+              ('bit_paid', COPPER, (0, (5, 1.6)), '^', 'By outcome, paid changes'),
+              ('bit', BLUE, '-', 'o', 'By outcome, preassigned')]
+    panels = [('curve', '(a)  United States'), ('mozi_totals', '(b)  Europe: Mozi'),
+              ('transfer_totals', '(c)  Europe: Flying Laptop')]
     for index, (suffix, title) in enumerate(panels):
-        values = pd.read_csv(OUT/('reporting_'+suffix+'.csv'))
+        values = pd.read_csv(OUT/('split_'+suffix+'.csv'))
         axis = axes[index]
         if index == 0:
             values = values[values.slot <= 150]
@@ -20,24 +20,24 @@ def reporting():
             axis.set_xlabel('Stage duration (s)')
             axis.set_ylabel('Messages saved (%)')
         else:
-            values = values[values.subset == 'all']
+
             axis.set_xlim(-1,101)
             axis.set_xticks([0,20,40,60,80,99])
             axis.set_xlabel('Cloud cover cutoff (%)')
         axis.set_title(title, loc='left', fontsize=8.7, pad=3.8)
-        axis.set_ylim(-9,76)
-        axis.set_yticks([0,20,40,60])
+        axis.set_ylim(-4,96)
+        axis.set_yticks([0,20,40,60,80])
         axis.grid(axis='y', color=GRID)
         axis.axhline(0, color=INK, lw=.55)
         for field, color, style, marker, label in series:
-            if index == 0 and field == 'assigned':
-                continue
+
+
             horizontal = values.slot if index == 0 else values.level
             percent = 100*(1-values[field]/values.one)
             axis.plot(horizontal, percent, color=color, ls=style, lw=1.12,
                       drawstyle='steps-pre' if index == 0 else 'default',
-                      marker=marker, markevery=((9 if field == 'assigned' else 5), 13) if index else (4, 11), ms=3.15, mew=.75,
-                      mfc='white' if field != 'predicted' else color, label=label)
+                      marker=marker, markevery=({'bit_group':2, 'bit_paid':7, 'bit':11}[field], 14 if index else 13), ms=3.0, mew=.75,
+                      mfc='white' if field != 'bit' else color, label=label)
     figure.legend(*axes[1].get_legend_handles_labels(), loc='upper center', ncol=3,
                   columnspacing=2.35, handlelength=2.45, bbox_to_anchor=(.528,.957))
     output(figure, 'reporting')
