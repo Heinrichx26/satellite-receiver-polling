@@ -1,0 +1,10 @@
+{
+  "graphs": 46,
+  "vectors": 31680,
+  "protocols": 500832,
+  "symbols": 3228,
+  "repair": {
+    "checks": 2512159,
+    "transcripts": 45830
+  }
+}

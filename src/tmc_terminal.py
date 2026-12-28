@@ -20,7 +20,7 @@ def all_defaults(edges, free, passed, failed):
     return winners | (incident & free & ~common)
 
 
-def menu_batch(edges, duration, menu, free, passed, failed):
+def report_masks(edges, duration, menu, free, passed, failed):
     incident = union(edge for edge in menu if not edge & failed) & free
     lowest = min(0 if edge & failed else duration[edge] for edge in menu)
     reachable = passed | free
@@ -40,7 +40,12 @@ def menu_batch(edges, duration, menu, free, passed, failed):
             needed |= unseen
         if unseen.bit_count()==1:
             single |= unseen
-    return needed | (incident & ~common)
+    return needed, incident & ~common
+
+
+def menu_batch(edges, duration, menu, free, passed, failed):
+    winners, invalidations = report_masks(edges, duration, menu, free, passed, failed)
+    return winners | invalidations
 
 
 def mask(status, value):

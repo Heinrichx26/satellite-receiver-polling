@@ -42,10 +42,11 @@ def read_orbit(row):
     return dict(tle=pair)
 
 
-def check_orbits(folder, satellite, all_days):
-    sites = pd.read_csv(BASE / 'locations.csv')
+def check_orbits(folder, satellite, all_days, laser=False):
+    locations_file = (folder if laser else BASE) / 'locations.csv'
+    sites = pd.read_csv(locations_file, float_precision='round_trip').iloc[:, :4]
     locations = {row[0]:list(row) for row in sites.itertuples(index=False, name=None)}
-    passes = pd.read_parquet(folder / 'passes_5_10.parquet')
+    passes = pd.read_parquet(folder / ('passes.parquet' if laser else 'passes_5_10.parquet'))
     rises = pd.read_parquet(folder / 'rises.parquet')
     entries = pd.read_csv(BASE / 'orbits.csv', parse_dates=['issued'])
     catalog = entries[entries.satellite == satellite].set_index('issued')
@@ -59,14 +60,15 @@ def check_orbits(folder, satellite, all_days):
         tracks = positions(day, list(locations.values()), 5, cached[issued])
         rebuilt = pd.DataFrame(arcs(day, list(locations.values()), tracks, 5, 10, issued))
         if satellite == 41731:
-            rebuilt = rebuilt.loc[rebuilt.start < pd.Timestamp('2026-01-25 22:15')]
+            cutoff = pd.Timestamp('2026-01-25 22:15')
+            rebuilt = rebuilt.loc[rebuilt.finish <= cutoff if laser else rebuilt.start < cutoff]
         fields = ['start', 'finish', 'left', 'right', 'begin_s', 'seconds']
         pd.testing.assert_frame_equal(expected[fields].reset_index(drop=True), rebuilt[fields].reset_index(drop=True), check_dtype=False)
         events = [event for start, block in rebuilt.groupby('start') for event in deadlines(start, block, locations, cached)]
         actual = pd.DataFrame(events).set_index(['start', 'code']).rise.sort_index()
         reference = rises[rises.start.isin(expected.start)].set_index(['start', 'code']).rise.sort_index()
         pd.testing.assert_series_equal(actual, reference)
-        print(satellite, day, len(rebuilt), 'pairs verified')
+        print(satellite, 'Europe' if laser else 'United States', day, len(rebuilt), 'pairs verified')
         if not all_days:
             break
 
@@ -80,4 +82,8 @@ if __name__ == '__main__':
         checked += check_slots(source, directory)
         if options.geometry:
             check_orbits(source, catalog_number, options.geometry == 'all')
+            laser_sites = BASE.parent/'tmc/laser'
+            if catalog_number == 42831:
+                laser_sites = laser_sites/'flying'
+            check_orbits(laser_sites, catalog_number, options.geometry == 'all', laser=True)
     print(checked, 'feasible launch schedules verified')

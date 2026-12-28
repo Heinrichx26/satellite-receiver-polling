@@ -17,9 +17,11 @@ from sky_receipts import HOST, download, extract
 from tmc_replay import DEST
 
 
-def actions(start, names, edges, due, history, pairs, prior):
+def actions(start, names, edges, due, history, pairs, prior, advance=False):
     deadline = min(due)
     current, previous, _ = samples(history, deadline, 'received')
+    if advance:
+        deadline = int(current[1].value//10**9) - 1
     previous_bit = (previous[2].cover.values < 3).astype(int)
     lag = np.where(previous[-1] <= deadline, previous_bit, 2)
     probabilities = prior.loc[names].values[np.arange(len(names)), lag]
@@ -44,8 +46,8 @@ def actions(start, names, edges, due, history, pairs, prior):
     return service(baseline), service(chosen), current[1], gain
 
 
-def extend(observations, hours):
-    directory = BASE.parent/'tmc'/'contacts'
+def extend(observations, hours, folder='contacts'):
+    directory = BASE.parent/'tmc'/folder
     cached = directory/'additional.csv'
     if cached.exists():
         rows = pd.read_csv(cached, parse_dates=['epoch'])
@@ -105,9 +107,9 @@ def evaluate(original, alternative, observations, mode, epoch):
             'positive':int(lower>0),'negative':int(upper<0),'flat':int(lower==upper==0)}
 
 
-def run(full, fetch):
-    windows = pd.read_csv(DEST/'policy_windows.csv', parse_dates=['start'])
-    target = windows.query('seconds==5 and gain>0').set_index('start')
+def run(full, fetch, advance=False):
+    windows = pd.read_csv(DEST/('reporting.csv' if advance else 'policy_windows.csv'), parse_dates=['start'])
+    target = windows.query('span>=5 and gain>0' if advance else 'seconds==5 and gain>0').set_index('start')
     prior = estimate()
     reports = []
     decisions = []
@@ -119,7 +121,7 @@ def run(full, fetch):
         for start, metric, names, edges, due, history, pairs in trace(True, folder):
             if metric!='seconds' or start not in part.index:
                 continue
-            original, alternative, epoch, gain = actions(start, names, edges, due, history, pairs, prior)
+            original, alternative, epoch, gain = actions(start, names, edges, due, history, pairs, prior, advance)
             assert gain==part.loc[start,'gain']
             decisions.append((period, start, original, alternative, epoch, gain))
     archive = pd.concat(reports).set_index(['epoch','code']).cover
@@ -132,9 +134,10 @@ def run(full, fetch):
     print('additional hours', len(required-available), flush=True)
     observations = archive.to_dict()
     if fetch:
-        records = extend(observations, required-available)
+        directory = 'reporting_contacts' if advance else 'contacts'
+        records = extend(observations, required-available, directory)
         if full:
-            pd.DataFrame(records).to_csv(BASE.parent/'tmc'/'contacts'/'sources.csv', index=False)
+            pd.DataFrame(records).to_csv(BASE.parent/'tmc'/directory/'sources.csv', index=False)
     rows = []
     for period,start,original,alternative,epoch,gain in decisions:
         for mode in ('snapshot','floor','ceil'):
@@ -149,12 +152,13 @@ def run(full, fetch):
     envelope = frame[frame['mode']!='snapshot'].groupby('start').lower.min()
     print('adverse timing per contact',envelope.sum(),'positive',(envelope>0).sum())
     name = 'contact' if full and fetch else ('contact_partial' if full else 'contact_smoke')
-    frame.to_csv(DEST/(name+'.csv'), index=False)
+    frame.to_csv(DEST/(('reporting_' if advance else '')+name+'.csv'), index=False)
 
 
 if __name__=='__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--all', action='store_true')
     parser.add_argument('--fetch', action='store_true')
+    parser.add_argument('--advance', action='store_true')
     args = parser.parse_args()
-    run(args.all, args.fetch)
+    run(args.all, args.fetch, args.advance)
